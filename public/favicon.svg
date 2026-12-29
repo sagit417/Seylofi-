@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80"><title>Seylofi</title><rect width="80" height="80" rx="20" fill="#100e1b"/><g transform="translate(8 8)">
+  <defs>
+    <linearGradient id="dawn" x1="7" y1="32" x2="47" y2="3" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9160f1"/><stop offset=".53" stop-color="#c4a3ff"/><stop offset="1" stop-color="#eee4ff"/>
+    </linearGradient>
+    <linearGradient id="dusk" x1="11" y1="60" x2="55" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4baff"/><stop offset=".5" stop-color="#ab80ff"/><stop offset="1" stop-color="#7946e6"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="12" y1="27" x2="51" y2="37" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6738cd"/><stop offset=".55" stop-color="#9c69ff"/><stop offset="1" stop-color="#d3b5ff"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 25 20 12l5 9 25 7c7 2 10 8 7 14L43 54l-4-11-25-7C7 34 4 30 6 25Z" fill="url(#fold)"/>
+  <path d="M6 25C7 19 20 5 28 5H60L49 17c-2 2-4 3-8 3H24c-7 0-13 6-10 16C8 34 4 30 6 25Z" fill="url(#dawn)"/>
+  <path d="M58 39C57 45 44 59 36 59H4l11-12c2-2 4-3 8-3h17c7 0 13-6 10-16 6 2 10 6 8 11Z" fill="url(#dusk)"/>
+</g></svg>

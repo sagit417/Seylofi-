@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Seylofi local data and build outputs
+.circle/
+recovery_file*
+traces.jsonl
+console.jsonl
+contracts/out
+contracts/cache
